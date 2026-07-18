@@ -1,0 +1,37 @@
+{
+  "format": "bluemagpie-pretrained",
+  "checkpoint": "step_0006000",
+  "files": [
+    "pytorch_model.bin",
+    "audiovae.pth",
+    "config.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "evaluation": {
+    "scope": "internal held-out evaluation",
+    "centroid_only": {
+      "cer": 0.07441389020336389,
+      "wer": 0.08565566378066376
+    },
+    "speaker_reference_audio_only": {
+      "cer": 0.08992608978902839,
+      "wer": 0.11774568024568023
+    },
+    "long_centroid_only": {
+      "cer": 0.07511737089201878,
+      "wer": 0.07511737089201878,
+      "chars_per_second": 4.017351942663145
+    },
+    "long_speaker_reference_audio_only": {
+      "cer": 0.0892018779342723,
+      "wer": 0.0892018779342723,
+      "chars_per_second": 4.017351942663145,
+      "chunk_speaker_similarity_drop": 0.1085478663444519
+    },
+    "reference_baseline": {
+      "cer": 0.114483,
+      "wer": 0.148266
+    }
+  }
+}

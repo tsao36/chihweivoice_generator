@@ -1,0 +1,8 @@
+# torch / gradio / spaces 由 ZeroGPU Space 環境提供，這裡不另外釘版本。
+# barbet 維持不釘版（與 bluemagpie 的相依規格一致，避免 direct-URL 衝突）。
+# bluemagpie 釘到 checkpoint step_0006000 對應的提交（含 numpy/python 版本上限、
+# EngineConfig 新預設值與 mmap 載入）；requirements.txt 內容改變也可避開 HF 的
+# Docker layer 舊安裝快取。
+git+https://github.com/OpenFormosa/Barbet.git
+git+https://github.com/OpenFormosa/BlueMagpie-TTS.git@ce384c8cc54efea1aaba7b9f1d7ded6c1c99aa9a
+soundfile
